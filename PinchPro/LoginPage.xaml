@@ -1,0 +1,55 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PinchPro.LoginPage"
+             Title="LoginPage">
+
+    <Grid BackgroundColor="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="220" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+
+        <Path Stroke="#000" Fill="#a1cca5" Data="m-8.49999,-5.02l396.06796,0l1.93204,152.03354c-196.05341,-164.74137 -199.96601,38.7936 -398,8.87964l0,-160.91318z"/>
+
+        <VerticalStackLayout Grid.Row="1" Padding="30" Spacing="20" VerticalOptions="Center">
+            
+            <VerticalStackLayout Grid.Row="0" VerticalOptions="Center" HorizontalOptions="Center" Margin="0,70,0,0">
+                <Label Text="Welcome Pincher!"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#111d13"
+                       HorizontalTextAlignment="Center"/>
+                <Label Text="Sign in to continue to Pinching"
+                       FontSize="16"
+                       TextColor="#415d43"
+                       HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+            
+            <Frame CornerRadius="10" BackgroundColor="#415d43" HasShadow="False" Padding="10">
+                <Entry Placeholder="Username"
+                       PlaceholderColor="White"
+                       TextColor="White"
+                       BackgroundColor="Transparent"/>
+            </Frame>
+
+            <Frame CornerRadius="10" BackgroundColor="#415d43" HasShadow="False" Padding="10">
+                <Entry Placeholder="Password"
+                       IsPassword="True"
+                       PlaceholderColor="White"
+                       TextColor="White"
+                       BackgroundColor="Transparent"/>
+            </Frame>
+
+            <Button Text="Login"
+                    BackgroundColor="#111d13"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Clicked="OnLoginClicked"/>
+
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>
